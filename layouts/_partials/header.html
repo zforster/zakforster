@@ -13,7 +13,7 @@
   <div class="plate">
     <h1>{{ site.Title }}</h1>
     <div class="who">
-      {{ with resources.Get site.Params.portrait }}{{ $p := .Crop "2300x2300 Left" }}{{ $p = $p.Resize "240x webp q82" }}<img src="{{ $p.RelPermalink }}" width="120" height="120" alt="Zak from behind, with a rucksack, looking out over an alpine valley">{{ end }}
+      {{ with resources.Get site.Params.portrait }}{{/* Crop in on Zak: trim right and below, then left and above */}}{{ $p := .Crop "2180x3700 TopLeft" }}{{ $p = $p.Crop "1900x1900 BottomRight" }}{{ $p = $p.Resize "240x webp q82" }}<img src="{{ $p.RelPermalink }}" width="120" height="120" alt="Zak from behind, with a rucksack, looking out over an alpine valley">{{ end }}
       <p>{{ site.Params.headline }}</p>
     </div>
   </div>
