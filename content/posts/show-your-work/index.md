@@ -9,7 +9,7 @@ categories = ['Book Notes', 'Self Help']
   author = "Austin Kleon"
   link = "https://amzn.to/4bpsz5o"
   linkText = "Get the book on Amazon"
-  line = "Give what you have. To someone, it may be better than you dare to think"
+  line = "In order to be found, you have to be findable"
 +++
 
 ## 🚀 What’s the Theme?
