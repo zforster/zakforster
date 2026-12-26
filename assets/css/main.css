@@ -18,6 +18,7 @@
   --code: light-dark(#f4f1f2, #211f20);
   --serif: Newsreader, Georgia, "Times New Roman", serif;
   --sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  --column: 45rem;
   --gap: clamp(1.5rem, 3vw, 2.5rem);
 }
 :root[data-theme="light"] { color-scheme: light; }
@@ -112,16 +113,16 @@ a:has(> .cover) { text-decoration: none; }
 .topics { columns: 16rem; font-size: 1.375rem; padding-bottom: 4rem; list-style: none; margin-block: 0; color: var(--ink-2); }
 .topics a { color: var(--ink); }
 
-/* Article */
+/* Article. Two widths only: the text column, which photos and code share, and full width for panoramic lead photos. */
 .story .label { margin-inline: auto; }
 .story { max-width: 61rem; text-align: center; padding-block: clamp(2rem, 5vw, 4rem) var(--gap); }
 .story h1 { font-size: clamp(2.375rem, 1.4rem + 4vw, 4.5rem); line-height: 1; letter-spacing: -.028em; }
 .story .stand { max-width: 40rem; margin: 1.25rem auto 0; }
-.hero { max-width: 60rem; }
+.hero { max-width: calc(var(--column) + 2 * clamp(1.125rem, 4vw, 2.5rem)); }
 .hero.wide { max-width: 76rem; }
 .hero img { width: 100%; }
-.prose { padding-block: calc(var(--gap) * 1.3); font-size: clamp(1.1875rem, 1.13rem + .25vw, 1.3125rem); line-height: 1.58; }
-.prose > * { max-width: 41rem; margin: 0 auto 1.2em; }
+.prose { padding-block: calc(var(--gap) * 1.3); font-size: clamp(1.1875rem, 1.1rem + .35vw, 1.375rem); line-height: 1.58; }
+.prose > * { max-width: var(--column); margin: 0 auto 1.2em; }
 .prose > p:first-child::first-letter, .prose > .toc + p::first-letter { float: left; font-size: 5.5em; line-height: .76; padding: .03em .06em 0 0; font-weight: 600; color: var(--accent); }
 .prose a { color: var(--accent); }
 .prose h2, .prose h3, .prose h4 { margin-top: 1.8em; margin-bottom: .6em; }
@@ -131,16 +132,15 @@ a:has(> .cover) { text-decoration: none; }
 .prose h2 + h3, .prose h3 + h4 { margin-top: 0; }
 .prose ul, .prose ol { padding-left: 1.3em; }
 .prose li { margin-bottom: .4em; }
-.prose > figure, .prose > p:has(> img:only-child) { max-width: 55rem; margin-block: 2.2em; }
+.prose > figure, .prose > p:has(> img:only-child) { margin-block: 2em; }
 .prose figure img, .prose p > img { width: 100%; }
 .prose figcaption { font: .9375rem/1.45 var(--sans); color: var(--ink-2); margin-top: .75rem; }
 .prose blockquote { font-size: 1.3em; line-height: 1.32; font-style: italic; padding-left: 1.25rem; border-left: 1px solid var(--accent); margin-block: 1.5em; }
 .prose blockquote p + p { margin-top: .6em; }
 .prose hr { border: 0; border-top: 1px solid var(--rule); margin-block: 2.5em; }
-.prose iframe { display: block; width: 100%; max-width: 55rem; border: 0; }
+.prose iframe { display: block; width: 100%; border: 0; }
 .prose > div[style] { margin-top: 1.5em !important; }
 .prose code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .84em; background: var(--code); padding: .1em .3em; overflow-wrap: anywhere; }
-.prose .highlight { max-width: 50rem; }
 .prose pre { margin: 0; padding: 1.25rem 1.5rem; background: var(--code); overflow-x: auto; font-size: 1rem; line-height: 1.55; }
 .prose > pre { margin-bottom: 1.2em; }
 .prose pre code { background: none; padding: 0; font-size: .9375rem; overflow-wrap: normal; }

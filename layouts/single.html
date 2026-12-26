@@ -9,7 +9,7 @@
     {{ range slice 480 800 1200 1800 }}{{ if lt . $i.Width }}
       {{ $r := $i.Resize (printf "%dx webp q80" .) }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink .) }}{{ if le . 1200 }}{{ $mid = $r }}{{ end }}
     {{ end }}{{ end }}
-    {{ $new := printf `src="%s" srcset="%s" sizes="(min-width: 960px) 880px, 100vw" width="%d" height="%d" loading="lazy" decoding="async"` $mid.RelPermalink (delimit $set ", ") $mid.Width $mid.Height }}
+    {{ $new := printf `src="%s" srcset="%s" sizes="(min-width: 800px) 720px, 100vw" width="%d" height="%d" loading="lazy" decoding="async"` $mid.RelPermalink (delimit $set ", ") $mid.Width $mid.Height }}
     {{ $content = replace $content $src $new }}
   {{ end }}
 {{ end }}
@@ -32,7 +32,7 @@
     {{ with .Description }}<p class="stand">{{ . }}</p>{{ end }}
     {{ partial "meta.html" . }}
   </header>
-  {{ with $img }}<div class="wrap hero{{ if gt (div (float .Width) .Height) 1.9 }} wide{{ end }}">{{ partial "img.html" (dict "img" . "alt" "" "eager" true "sizes" "(min-width: 1200px) 1140px, 100vw") }}</div>{{ end }}
+  {{ with $img }}<div class="wrap hero{{ if gt (div (float .Width) .Height) 1.9 }} wide{{ end }}">{{ partial "img.html" (dict "img" . "alt" "" "eager" true "sizes" (cond (gt (div (float .Width) .Height) 1.9) "(min-width: 1200px) 1140px, 100vw" "(min-width: 800px) 720px, 100vw")) }}</div>{{ end }}
   {{ end }}
   <div class="wrap prose">
     {{ if gt (len (findRE `<a href="#` .TableOfContents)) 3 }}<details class="toc"><summary>In this post</summary>{{ .TableOfContents }}</details>{{ end }}
