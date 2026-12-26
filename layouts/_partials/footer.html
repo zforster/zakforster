@@ -1,0 +1,19 @@
+<footer class="foot">
+  <div class="wrap cols">
+    <div class="who">
+      {{ with resources.Get site.Params.portrait }}{{/* Crop in on Zak: trim right and below, then left and above */}}{{ $p := .Crop "2180x3700 TopLeft" }}{{ $p = $p.Crop "1900x1900 BottomRight" }}{{ $p = $p.Resize "240x webp q82" }}<img src="{{ $p.RelPermalink }}" width="120" height="120" loading="lazy" alt="Zak from behind, with a rucksack, looking out over an alpine valley">{{ end }}
+      <div>
+        <h2>{{ site.Title }}</h2>
+        <p>{{ site.Params.bio }}</p>
+        <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+      </div>
+    </div>
+    <div>
+      <h2>Also by me</h2>
+      <ul>{{ range site.Menus.elsewhere }}
+        <li><a href="{{ .URL }}">{{ .Name }}</a> <span>{{ .Params.about | markdownify }}</span></li>{{ end }}
+      </ul>
+    </div>
+    <p class="small">© {{ now.Year }} {{ site.Title }} <a href="{{ "index.xml" | relURL }}">RSS feed</a></p>
+  </div>
+</footer>

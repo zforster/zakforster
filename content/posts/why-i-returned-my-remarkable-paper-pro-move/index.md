@@ -2,7 +2,7 @@
 date = "2025-10-20T19:14:00+01:00"
 draft = false
 title = "Why I'm Returning the reMarkable Paper Pro Move"
-categories = ['reMarkable', 'paper pro move']
+categories = ['Tech']
 description = "After testing the reMarkable Paper Pro Move, I decided to return it. Here’s my honest review covering battery life, writing experience, e-reading, and why it doesn’t fit my workflow."
 +++
 

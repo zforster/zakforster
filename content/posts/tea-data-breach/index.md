@@ -2,7 +2,7 @@
 date = "2025-07-30T22:24:00+01:00"
 draft = false
 title = "Tea App Data Breach: Learning From Gross Incompetence"
-categories = ['Software Engineering', 'Security', 'Data Breach']
+categories = ['Tech']
 description = "The Tea app suffered massive data leaks exposing personal images and messages. Learn how misconfigurations and poor security practices caused this breach."
 +++
 

@@ -2,7 +2,7 @@
 date = "2025-06-29T20:00:00+01:00"
 draft = false
 title = "Build Rapid AWS Serverless Prototypes with Moto + Python 🚀"
-categories = ['Python', 'Software Engineering', 'Moto', 'AWS']
+categories = ['Tech']
 description = "Learn how to rapidly prototype AWS serverless applications using Moto and Python. Mock AWS services locally for fast iteration without deploying real infrastructure."
 +++
 

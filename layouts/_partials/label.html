@@ -1,0 +1,3 @@
+{{- /* The post's category. Book notes link to the Reading list instead. */ -}}
+{{- if .Params.book }}<a class="label" href="{{ (site.GetPage "/books").RelPermalink }}">{{ (site.GetPage "/books").LinkTitle }}</a>
+{{- else }}{{ with .GetTerms "categories" }}{{ with index . 0 }}<a class="label" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}{{ end -}}

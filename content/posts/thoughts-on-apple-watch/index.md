@@ -2,7 +2,7 @@
 date = "2026-01-25T08:24:00"
 draft = true
 title = "A Watch Enthusiast’s Take on the Apple Watch"
-categories = ['Apple Watch SE 3']
+categories = ['Tech']
 description = "A watch enthusiast’s take on the Apple Watch and its place in modern watch culture."
 +++
 

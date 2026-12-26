@@ -1,0 +1,17 @@
+{{- /* Responsive image. Context: dict "img" resource, "alt", "sizes", optional "ratio" (e.g. 1.5 crops to 3:2), "eager" */ -}}
+{{- $img := .img -}}
+{{- with .ratio -}}
+  {{- $w := math.Min $img.Width (mul $img.Height .) | int -}}
+  {{- $img = $img.Crop (printf "%dx%d Center" $w (div $w (float .) | int)) -}}
+{{- end -}}
+{{- $set := slice -}}{{- $mid := $img -}}
+{{- range slice 480 800 1200 1800 -}}
+  {{- if lt . $img.Width -}}
+    {{- $r := $img.Resize (printf "%dx webp q80" .) -}}
+    {{- $set = $set | append (printf "%s %dw" $r.RelPermalink .) -}}
+    {{- if le . 1200 -}}{{- $mid = $r -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $set -}}{{- $mid = $img.Resize (printf "%dx webp q82" $img.Width) -}}{{- end -}}
+<img src="{{ $mid.RelPermalink }}"{{ with $set }} srcset="{{ delimit . ", " }}" sizes="{{ $.sizes }}"{{ end }} width="{{ $mid.Width }}" height="{{ $mid.Height }}" alt="{{ .alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+{{- /**/ -}}

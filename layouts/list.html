@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="wrap title"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="stand">{{ . }}</p>{{ end }}
+  {{ $here := . }}
+  <nav class="browse" aria-label="Categories">
+    <a href="{{ (site.GetPage "/posts").RelPermalink }}"{{ if eq .Kind "section" }} aria-current="page"{{ end }}>All</a>
+    {{ range site.Taxonomies.categories.Alphabetical }}{{ if ne .Name "books" }}<a href="{{ .Page.RelPermalink }}"{{ if eq .Page $here }} aria-current="page"{{ end }}>{{ .Page.LinkTitle }}</a>{{ end }}
+    {{ end }}<a href="{{ (site.GetPage "/books").RelPermalink }}">{{ (site.GetPage "/books").LinkTitle }}</a>
+  </nav>
+</div>
+<div class="wrap">
+  {{ range .Pages.GroupByDate "2006" }}
+  <section class="year"><h2>{{ .Key }}</h2><div>{{ range .Pages }}{{ partial "row.html" . }}{{ end }}</div></section>
+  {{ end }}
+</div>
+{{ end }}

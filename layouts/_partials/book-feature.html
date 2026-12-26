@@ -1,0 +1,9 @@
+<article class="feature">
+  <a href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "cover.html" . }}</a>
+  <div>
+    {{ with .Params.book.line }}<blockquote>“{{ . }}”</blockquote>{{ end }}
+    <h3><a href="{{ .RelPermalink }}">{{ .Params.book.title }}</a></h3>
+    <p>{{ .Params.book.author }}</p>
+    {{ partial "meta.html" . }}
+  </div>
+</article>

@@ -1,0 +1,66 @@
+baseURL = "https://zakforster.com/"
+locale = "en-GB"
+title = "Zak Forster"
+timeZone = "Europe/London"
+enableRobotsTXT = true
+enableEmoji = true
+summaryLength = 40
+
+[params]
+  description = "Zak Forster’s personal site: things I’m trying, reading and learning, from technology and books to everyday life."
+  # Shown in the footer of every page
+  bio = "I’m a software engineer with experience at leading financial institutions in London. Outside of work, I use this site as a space where I explore and write about my various and often uncorrelated interests."
+  email = "zak@zakforster.com"
+  portrait = "img/23785D8E-D7E8-4319-950A-9DAA89F4DD95.JPG"
+
+[services.googleAnalytics]
+  id = "G-CRTVKKQF2P"
+
+[taxonomies]
+  category = "categories"
+
+[menus]
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/posts"
+    weight = 10
+  [[menus.main]]
+    name = "Reading list"
+    pageRef = "/books"
+    weight = 20
+
+  # My other sites, listed in the footer
+  [[menus.elsewhere]]
+    name = "Short Haul Hikes"
+    url = "https://shorthaulhikes.com/"
+    weight = 10
+    [menus.elsewhere.params]
+      about = "Inspired by my efforts to seek adventure despite limited free time, *Short Haul Hikes* is where I post curated hiking guides that show not all outdoor adventures require a sabbatical from work."
+  # Hidden for now. Uncomment to bring it back.
+  # [[menus.elsewhere]]
+  #   name = "Zakonomics"
+  #   url = "https://zakonomics.com/"
+  #   weight = 20
+  #   [menus.elsewhere.params]
+  #     about = "Investing, economics and UK politics."
+
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.highlight]
+  noClasses = false
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML"]
+  term = ["HTML", "RSS"]
+
+# Category pages stay out of the sitemap, as before
+[[cascade]]
+  [cascade.sitemap]
+    disable = true
+  [cascade.target]
+    kind = "{taxonomy,term}"

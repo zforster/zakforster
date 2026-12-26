@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ $books := (where (where site.RegularPages "Section" "posts") "Params.book" "ne" nil).ByDate.Reverse }}
+<div class="wrap title"><h1>{{ .Title }}</h1>{{ with .Description }}<p class="stand">{{ . }}</p>{{ end }}</div>
+<section class="books">
+  <div class="wrap">
+    {{ range first 1 $books }}{{ partial "book-feature.html" . }}{{ end }}
+    {{ with after 1 $books }}<div class="shelf">{{ range . }}{{ partial "book-card.html" . }}{{ end }}</div>{{ end }}
+  </div>
+</section>
+{{ end }}
