@@ -2,7 +2,7 @@
 date = "2026-01-07T09:43:00"
 draft = false
 title = "Setting My Objectives For 2026"
-categories = ['goals', 'reflection', '2026']
+categories = ['Life']
 +++
 
 The start of a new year is the perfect opportunity to reflect on the direction of our lives over the prior twelve months. It is a chance to evaluate our current circumstances and set directional objectives to help us achieve goals and address any imbalances.

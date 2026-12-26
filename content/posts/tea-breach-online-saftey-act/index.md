@@ -2,7 +2,7 @@
 date = "2025-08-01T20:18:00+01:00"
 draft = false
 title = "Tea App Leak Exposes Flaws in UK's Online Safety Act"
-categories = ['Online Safety Act', 'Security', 'Data Breach']
+categories = ['Tech']
 description = "The Tea app data leak highlights serious privacy flaws in the UK's Online Safety Act, exposing vulnerabilities in third-party age verification systems."
 +++
 

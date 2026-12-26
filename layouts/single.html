@@ -37,7 +37,6 @@
   <div class="wrap prose">
     {{ if gt (len (findRE `<a href="#` .TableOfContents)) 3 }}<details class="toc"><summary>In this post</summary>{{ .TableOfContents }}</details>{{ end }}
     {{ $content | safeHTML }}
-    {{ with .GetTerms "categories" }}<p class="filed">Filed under {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p>{{ end }}
   </div>
 </article>
 <nav class="wrap next" aria-label="More posts">

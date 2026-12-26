@@ -2,7 +2,7 @@
 date = "2026-02-19T22:29:00"
 draft = false
 title = "I Quit Drinking Alcohol 50 Days Ago - Here’s What Changed"
-categories = ['Alcohol Free', 'Reflection']
+categories = ['Life']
 description = "A personal reflection on completing Dry January and spending one month without alcohol."
 +++
 

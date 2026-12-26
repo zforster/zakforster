@@ -3,7 +3,7 @@ date = '{{ .Date }}'
 draft = true
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
 description = ''
-categories = ['Book Notes']
+categories = ['Books']
 
 # Having a [book] section is what puts a post on the Books page.
 # Save the cover next to this file as cover.jpg (or .png).

@@ -2,7 +2,7 @@
 date = "2025-06-22T20:00:47+01:00"
 draft = false
 title = "Pydantic vs Data Classes: Which Should You Use?"
-categories = ['Python', 'Software Engineering', 'Data Modelling']
+categories = ['Tech']
 description = "Compare Pydantic models and Python data classes. Learn when to use each for validation, type safety, serialization, and maintainable data modelling."
 +++
 

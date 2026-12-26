@@ -1,1 +1,3 @@
-{{- with .GetTerms "categories" }}{{ with index . 0 }}<a class="label" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end -}}
+{{- /* The post's category. Book notes link to the Books page instead. */ -}}
+{{- if .Params.book }}<a class="label" href="{{ (site.GetPage "/books").RelPermalink }}">Books</a>
+{{- else }}{{ with .GetTerms "categories" }}{{ with index . 0 }}<a class="label" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}{{ end -}}

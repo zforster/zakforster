@@ -7,11 +7,11 @@ enableEmoji = true
 summaryLength = 40
 
 [params]
-  description = "Personal website of Zak Forster: writing on software, books, the outdoors and whatever else is on my mind."
+  description = "Zak Forster’s personal site: things I’m trying, reading and learning, from technology and books to everyday life."
   # Shown in the masthead on the home page
-  headline = "Software Engineer / Aspiring Adventure Seeker"
+  headline = "Things I’m trying, reading and learning."
   # Shown in the footer of every page
-  bio = "A professional Software Engineer with experience at leading financial institutions in London. Outside of work I’ve been making an effort to get outdoors, chasing small adventures and documenting the process here."
+  bio = "I’m a software engineer with experience at leading financial institutions in London. This is where I write about whatever I’m trying, reading or learning at the moment, whether that’s technology, a good book or life in general."
   email = "zak@zakforster.com"
   portrait = "img/23785D8E-D7E8-4319-950A-9DAA89F4DD95.JPG"
 

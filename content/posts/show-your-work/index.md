@@ -2,7 +2,7 @@
 date = "2025-06-09T21:55:47+01:00"
 draft = false
 title = "Show Your Work! (Austin Kleon)"
-categories = ['Book Notes', 'Self Help']
+categories = ['Books']
 
 [book]
   title = "Show Your Work!"
@@ -12,7 +12,7 @@ categories = ['Book Notes', 'Self Help']
   line = "In this day and age, if your work isn’t online, it doesn’t exist"
 +++
 
-## 🚀 What’s the Theme?
+## What’s the Theme?
 
 `Show Your Work!` by Austin Kleon is a book that encourages us to become comfortable with self-promotion by sharing and documenting our work online. The premise is simple; if we want people to know about what we do, we have to start sharing it.
 
@@ -22,7 +22,7 @@ The book provides practical advice on how to share our process in ways that attr
 
 Kleon introduces the concept of flow: the small, frequent posts we share as part of our everyday activity. Over time, enough flow can give rise to stock: our content that has longevity. For example, a series of tweets might form a recurring theme, eventually inspiring a chapter in a book.
 
-## 🤷‍♂️ Who Should Read This?
+## Who Should Read This?
 
 > a book for people who hate the very idea of self-promotion
 
@@ -37,7 +37,7 @@ Maybe you are correct. Perhaps your work isn't quite there yet, and you will pro
 
 If you’ve ever had the urge to share your interests online but needed some encouragement, this book might be just what you need.
 
-## 💡 My Key Takeaways
+## My Key Takeaways
 
 ### 1 - Be Findable
 
@@ -99,7 +99,7 @@ Ask yourself what you could have improved upon, or didn't get to and go again.
 
 At some point however, you may burn out. Take sababaticals; these daily, weekly, or monthly breaks can make all the difference, leaving us revitalised for the next project.
 
-## 🧠 Things That Made Me Think
+## Things That Made Me Think
 
 ### 1 - The Importance of a Personal Website
 
@@ -129,13 +129,13 @@ A little morbid, but this book encourages us to read obituaries...
 
 The author uses them to reflect on the certainty of death, while keeping it at arm’s length. Obituaries aren't really about death anyway; they celebrate the achievements of someone who took risks and gained recognition.
 
-Reflecting on our inevitable end puts everything else into perspective. When contemplating our life choices, we often focus on the risks involved. These risks seem less daunting when you remember that you will, unfortunately, die eventually (sorry Bryan Johnson 😔).
+Reflecting on our inevitable end puts everything else into perspective. When contemplating our life choices, we often focus on the risks involved. These risks seem less daunting when you remember that you will, unfortunately, die eventually (sorry Bryan Johnson).
 
 > Remembering that I'll be dead soon is the most important tool I've ever encountered to help me make the big choices in life.
 > Almost everything, all external expectations, all pride, all fear of embarrassment or failure, these things just fall away in the face of death, leaving only what is truly important.
 > Remembering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose.
 
-## 🔥 Lines That Hit Hard
+## Lines That Hit Hard
 
 > In order to be found, you have to be findable
 
@@ -147,6 +147,6 @@ Reflecting on our inevitable end puts everything else into perspective. When con
 
 > In this day and age, if your work isn't online, it doesn't exist
 
-## ✅ How I’m Using This
+## How I’m Using This
 
-This book has given me the gentle push I needed to realise I should share more of my thoughts and expertise online. Ultimately, it has led to the creation of this website, which I intend to fill slowly with things I find interesting or insights I want to share. I don’t have a clear direction for it yet, but I am excited to see where it goes! Thanks for reading ✌️
+This book has given me the gentle push I needed to realise I should share more of my thoughts and expertise online. Ultimately, it has led to the creation of this website, which I intend to fill slowly with things I find interesting or insights I want to share. I don’t have a clear direction for it yet, but I am excited to see where it goes! Thanks for reading

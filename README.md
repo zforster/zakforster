@@ -10,7 +10,7 @@ Needs Hugo 0.146 or newer, extended edition (deployed with 0.162.1). Pushes to `
 
     hugo new posts/my-2027-goals/index.md
 
-Put `featured.jpg` (or `.png`) beside `index.md` for the main picture. The newest post leads the home page. The first category becomes the label above the headline, and `description` is the line below it. Photos in a post are resized automatically.
+Put `featured.jpg` (or `.png`) beside `index.md` for the main picture. The newest post leads the home page. Give each post one category, `Life`, `Outdoors` or `Tech`, which becomes the label above the headline, and `description` is the line below it. Photos in a post are resized automatically.
 
 ## Write a book note
 
