@@ -11,7 +11,7 @@ summaryLength = 40
   # Shown in the masthead on the home page
   headline = "Things I’m trying, reading and learning."
   # Shown in the footer of every page
-  bio = "I’m a software engineer with experience at leading financial institutions in London. Outside of work, I use this site as a space where I can explore and write about various, often uncorrelated, topics and interests."
+  bio = "I’m a software engineer with experience at leading financial institutions in London. Outside of work, I use this site as a space where I can explore various often uncorrelated topics and interests of mine."
   email = "zak@zakforster.com"
   portrait = "img/23785D8E-D7E8-4319-950A-9DAA89F4DD95.JPG"
 
