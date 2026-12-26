@@ -47,8 +47,8 @@ h2 a:hover, h3 a:hover { text-decoration: underline; }
 .stand { font-size: clamp(1.1875rem, 1.1rem + .5vw, 1.4375rem); line-height: 1.38; color: var(--ink-2); text-wrap: pretty; }
 
 /* Header */
-.bar { display: flex; align-items: center; gap: 1.5rem; min-height: 4rem; border-bottom: 1px solid var(--rule); }
-.name { font-size: 1.625rem; font-weight: 650; letter-spacing: -.02em; text-decoration: none; }
+.bar { display: flex; align-items: center; gap: 1.5rem; min-height: 3.25rem; border-bottom: 1px solid var(--rule); }
+.name { font-size: 1.625rem; line-height: 1; padding-top: .2em; font-weight: 650; letter-spacing: -.02em; text-decoration: none; }
 .bar nav { display: flex; gap: 1.5rem; font-size: 1rem; font-weight: 550; margin-left: auto; }
 .masthead nav { margin-left: 0; margin-right: auto; }
 .bar nav a { text-decoration: none; padding-block: .75rem; }
