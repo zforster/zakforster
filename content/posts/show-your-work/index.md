@@ -9,7 +9,7 @@ categories = ['Book Notes', 'Self Help']
   author = "Austin Kleon"
   link = "https://amzn.to/4bpsz5o"
   linkText = "Get the book on Amazon"
-  line = "In order to be found, you have to be findable"
+  line = "In this day and age, if your work isn’t online, it doesn’t exist"
 +++
 
 ## 🚀 What’s the Theme?
