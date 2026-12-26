@@ -38,12 +38,13 @@ summaryLength = 40
     weight = 10
     [menus.elsewhere.params]
       about = "Small trips. Proper adventures."
-  [[menus.elsewhere]]
-    name = "Zakonomics"
-    url = "https://zakonomics.com/"
-    weight = 20
-    [menus.elsewhere.params]
-      about = "Investing, economics and UK politics."
+  # Hidden for now. Uncomment to bring it back.
+  # [[menus.elsewhere]]
+  #   name = "Zakonomics"
+  #   url = "https://zakonomics.com/"
+  #   weight = 20
+  #   [menus.elsewhere.params]
+  #     about = "Investing, economics and UK politics."
 
 [markup.goldmark.renderer]
   unsafe = true
