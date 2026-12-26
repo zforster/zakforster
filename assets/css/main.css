@@ -55,9 +55,9 @@ h2 a:hover, h3 a:hover { text-decoration: underline; }
 .bar nav a:hover, .bar nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .4em; }
 .theme { display: grid; place-items: center; width: 44px; height: 44px; margin-right: -12px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
 .plate { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding-block: clamp(1rem, 2vw, 1.5rem); border-bottom: 4px solid var(--ink); }
-.plate h1 { font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1; font-weight: 600; letter-spacing: -.035em; margin-left: -.02em; white-space: nowrap; }
-.who { display: flex; align-items: center; gap: 1rem; max-width: 19rem; font-size: 1.1875rem; line-height: 1.25; font-style: italic; }
-.who img { width: 4.5rem; height: 4.5rem; object-fit: cover; flex: none; }
+.plate h1 { font-size: clamp(2.25rem, 3.5vw, 2.75rem); line-height: 1; padding-top: .16em; font-weight: 600; letter-spacing: -.035em; margin-left: -.02em; white-space: nowrap; }
+.who { display: flex; align-items: center; gap: 1rem; max-width: 19rem; font-size: 1.125rem; line-height: 1.25; font-style: italic; }
+.who img { width: 4rem; height: 4rem; object-fit: cover; flex: none; }
 
 /* Front page */
 .lead { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: var(--gap); padding-block: var(--gap); }
