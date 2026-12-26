@@ -1,9 +1,12 @@
 <footer class="foot">
   <div class="wrap cols">
-    <div>
-      <h2>{{ site.Title }}</h2>
-      <p>{{ site.Params.bio }}</p>
-      <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    <div class="who">
+      {{ with resources.Get site.Params.portrait }}{{/* Crop in on Zak: trim right and below, then left and above */}}{{ $p := .Crop "2180x3700 TopLeft" }}{{ $p = $p.Crop "1900x1900 BottomRight" }}{{ $p = $p.Resize "240x webp q82" }}<img src="{{ $p.RelPermalink }}" width="120" height="120" loading="lazy" alt="Zak from behind, with a rucksack, looking out over an alpine valley">{{ end }}
+      <div>
+        <h2>{{ site.Title }}</h2>
+        <p>{{ site.Params.bio }}</p>
+        <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+      </div>
     </div>
     <div>
       <h2>Also by me</h2>

@@ -54,11 +54,8 @@ h2 a:hover, h3 a:hover { text-decoration: underline; }
 .bar nav a { text-decoration: none; padding-block: .75rem; }
 .bar nav a:hover, .bar nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .4em; }
 .theme { display: grid; place-items: center; width: 44px; height: 44px; margin-right: -12px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
-.plate { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding-block: clamp(1rem, 2vw, 1.5rem); border-bottom: 4px solid var(--ink); }
+.plate { padding-block: clamp(1rem, 2vw, 1.5rem); border-bottom: 4px solid var(--ink); }
 .plate h1 { font-size: clamp(2.25rem, 3.5vw, 2.75rem); line-height: 1; padding-top: .16em; font-weight: 600; letter-spacing: -.035em; margin-left: -.02em; white-space: nowrap; }
-.who { display: flex; align-items: center; gap: 1rem; max-width: 19rem; font-size: 1.125rem; line-height: 1.25; font-style: italic; }
-.who p { max-width: 9.5rem; text-wrap: balance; }
-.who img { width: 4.5rem; height: 4.5rem; border-radius: 50%; object-fit: cover; flex: none; }
 
 /* Front page */
 .lead { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: var(--gap); padding-block: var(--gap); }
@@ -170,6 +167,8 @@ a:has(> .cover) { text-decoration: none; }
 /* Footer */
 .foot { background: light-dark(#161415, #201e1f); color: #f0edee; padding-block: calc(var(--gap) * 1.5) var(--gap); }
 .cols { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: calc(var(--gap) * 2); }
+.who { display: flex; align-items: flex-start; gap: 1.5rem; }
+.who img { width: 6rem; height: 6rem; border-radius: 50%; flex: none; }
 .foot h2 { font-size: 1.625rem; margin-bottom: .75rem; }
 .foot p, .foot span { color: #c3bcbf; max-width: 36rem; }
 .foot p + p { margin-top: .75rem; }
@@ -193,10 +192,8 @@ a:has(> .cover) { text-decoration: none; }
   .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 560px) {
-  .plate { flex-direction: column; align-items: flex-start; gap: .75rem; }
-  .who { font-size: 1.0625rem; }
-  .who p { max-width: none; }
-  .who img { width: 3rem; height: 3rem; }
+  .who { flex-direction: column; gap: 1rem; }
+  .who img { width: 5rem; height: 5rem; }
   .thumb { width: 6.5rem; }
   .thumb.book { padding: .75rem; }
   .thumb.book .cover { width: 100%; }
