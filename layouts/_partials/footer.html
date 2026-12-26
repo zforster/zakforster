@@ -11,7 +11,7 @@
     <div>
       <h2>Also by me</h2>
       <ul>{{ range site.Menus.elsewhere }}
-        <li><a href="{{ .URL }}">{{ .Name }}</a> <span>{{ .Params.about }}</span></li>{{ end }}
+        <li><a href="{{ .URL }}">{{ .Name }}</a> <span>{{ .Params.about | markdownify }}</span></li>{{ end }}
       </ul>
     </div>
     <p class="small">© {{ now.Year }} {{ site.Title }} <a href="{{ "index.xml" | relURL }}">RSS feed</a></p>

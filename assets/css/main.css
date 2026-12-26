@@ -172,7 +172,7 @@ a:has(> .cover) { text-decoration: none; }
 .foot h2 { font-size: 1.625rem; margin-bottom: .75rem; }
 .foot p, .foot span { color: #c3bcbf; max-width: 36rem; }
 .foot p + p { margin-top: .75rem; }
-.foot a { color: #fff; }
+.foot a, .foot em { color: #fff; }
 .foot ul { list-style: none; margin: 0; padding: 0; }
 .foot li { margin-bottom: .75rem; }
 .foot li a { font-size: 1.1875rem; }
