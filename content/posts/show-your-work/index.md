@@ -3,9 +3,14 @@ date = "2025-06-09T21:55:47+01:00"
 draft = false
 title = "Show Your Work! (Austin Kleon)"
 categories = ['Book Notes', 'Self Help']
-+++
 
-**[✅📘 Grab the Book on Amazon »](https://amzn.to/4bpsz5o)**
+[book]
+  title = "Show Your Work!"
+  author = "Austin Kleon"
+  link = "https://amzn.to/4bpsz5o"
+  linkText = "Get the book on Amazon"
+  line = "Give what you have. To someone, it may be better than you dare to think"
++++
 
 ## 🚀 What’s the Theme?
 

@@ -1,0 +1,1 @@
+{{- with .GetTerms "categories" }}{{ with index . 0 }}<a class="label" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end -}}

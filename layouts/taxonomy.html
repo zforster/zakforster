@@ -1,0 +1,4 @@
+{{ define "main" }}
+<div class="wrap title"><h1>{{ .Title }}</h1></div>
+<ul class="wrap topics">{{ range .Data.Terms.ByCount }}<li><a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a> {{ .Count }}</li>{{ end }}</ul>
+{{ end }}

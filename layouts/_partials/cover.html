@@ -1,0 +1,6 @@
+{{- /* Book cover: cover.* in the post folder, else featured.*, else a plain typeset one */ -}}
+{{- $b := .Params.book -}}{{- $img := .Resources.GetMatch "cover*" | default (.Resources.GetMatch "featured*") -}}
+<span class="cover">
+{{- with $img }}{{ partial "img.html" (dict "img" . "alt" (printf "Cover of %s by %s" $b.title $b.author) "sizes" "(min-width: 800px) 340px, 60vw") }}
+{{- else }}<span class="blank"><b>{{ $b.title }}</b>{{ $b.author }}</span>{{ end -}}
+</span>

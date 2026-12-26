@@ -1,0 +1,46 @@
+{{ define "main" }}
+{{ $all := (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+{{ $books := where $all "Params.book" "ne" nil }}
+{{ $posts := where $all "Params.book" "eq" nil }}
+<div class="wrap">
+  {{ range first 1 $posts }}{{ $p := . }}
+  <article class="lead">
+    {{ with .Resources.GetMatch "featured*" }}<a href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "img.html" (dict "img" . "alt" "" "ratio" 1.5 "eager" true "sizes" "(min-width: 800px) 62vw, 100vw") }}</a>{{ end }}
+    <div>
+      {{ partial "label.html" . }}
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      {{ with .Description }}<p class="stand">{{ . }}</p>{{ end }}
+      {{ partial "meta.html" . }}
+    </div>
+  </article>
+  {{ end }}
+  <div class="three">
+    {{ range first 3 (after 1 $posts) }}{{ $p := . }}
+    <article>
+      {{ with .Resources.GetMatch "featured*" }}<a href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "img.html" (dict "img" . "alt" "" "ratio" 1.5 "sizes" "(min-width: 800px) 30vw, 100vw") }}</a>{{ end }}
+      {{ partial "label.html" . }}
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+      {{ partial "meta.html" . }}
+    </article>
+    {{ end }}
+  </div>
+</div>
+{{ with $books }}
+<section class="books">
+  <div class="wrap">
+    <div class="head"><h2>Books</h2><a href="{{ (site.GetPage "/books").RelPermalink }}">All book notes</a></div>
+    {{ range first 1 . }}{{ partial "book-feature.html" . }}{{ end }}
+    {{ with first 4 (after 1 .) }}<div class="shelf">{{ range . }}{{ partial "book-card.html" . }}{{ end }}</div>{{ end }}
+  </div>
+</section>
+{{ end }}
+{{ with first 6 (after 4 $posts) }}
+<section class="wrap more">
+  <div class="head"><h2>More from the blog</h2><a href="{{ (site.GetPage "/posts").RelPermalink }}">All posts</a></div>
+  <div class="two">{{ range . }}
+    <article>{{ partial "label.html" . }}<h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>{{ partial "meta.html" . }}</article>{{ end }}
+  </div>
+</section>
+{{ end }}
+{{ end }}

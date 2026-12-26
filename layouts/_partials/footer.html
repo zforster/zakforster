@@ -1,0 +1,16 @@
+<footer class="foot">
+  <div class="wrap cols">
+    <div>
+      <h2>{{ site.Title }}</h2>
+      <p>{{ site.Params.bio }}</p>
+      <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    </div>
+    <div>
+      <h2>Elsewhere</h2>
+      <ul>{{ range site.Menus.elsewhere }}
+        <li><a href="{{ .URL }}">{{ .Name }}</a> <span>{{ .Params.about }}</span></li>{{ end }}
+      </ul>
+    </div>
+    <p class="small">© {{ now.Year }} {{ site.Title }} <a href="{{ "index.xml" | relURL }}">RSS feed</a></p>
+  </div>
+</footer>

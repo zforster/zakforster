@@ -1,0 +1,47 @@
+{{ define "main" }}
+{{ $img := .Resources.GetMatch "featured*" }}
+{{/* Photos in the post body are written as plain <img> or Markdown; serve resized versions of them. */}}
+{{ $content := .Content }}
+{{ range .Resources.ByType "image" }}
+  {{ $src := printf `src="%s"` .Name }}
+  {{ if and (in $content $src) (in (slice "jpeg" "png") .MediaType.SubType) }}
+    {{ $set := slice }}{{ $mid := . }}{{ $i := . }}
+    {{ range slice 480 800 1200 1800 }}{{ if lt . $i.Width }}
+      {{ $r := $i.Resize (printf "%dx webp q80" .) }}{{ $set = $set | append (printf "%s %dw" $r.RelPermalink .) }}{{ if le . 1200 }}{{ $mid = $r }}{{ end }}
+    {{ end }}{{ end }}
+    {{ $new := printf `src="%s" srcset="%s" sizes="(min-width: 960px) 880px, 100vw" width="%d" height="%d" loading="lazy" decoding="async"` $mid.RelPermalink (delimit $set ", ") $mid.Width $mid.Height }}
+    {{ $content = replace $content $src $new }}
+  {{ end }}
+{{ end }}
+<article>
+  {{ with .Params.book }}
+  <header class="books"><div class="wrap feature">
+    {{ partial "cover.html" $ }}
+    <div>
+      {{ partial "label.html" $ }}
+      <h1>{{ .title }}</h1>
+      <p class="stand">{{ .author }}</p>
+      {{ partial "meta.html" $ }}
+      {{ with .link }}<p><a class="get" href="{{ . }}">{{ $.Params.book.linkText | default "Get the book" }}</a></p>{{ end }}
+    </div>
+  </div></header>
+  {{ else }}
+  <header class="wrap story">
+    {{ partial "label.html" . }}
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="stand">{{ . }}</p>{{ end }}
+    {{ partial "meta.html" . }}
+  </header>
+  {{ with $img }}<div class="wrap hero{{ if gt (div (float .Width) .Height) 1.9 }} wide{{ end }}">{{ partial "img.html" (dict "img" . "alt" "" "eager" true "sizes" "(min-width: 1200px) 1140px, 100vw") }}</div>{{ end }}
+  {{ end }}
+  <div class="wrap prose">
+    {{ if gt (len (findRE `<a href="#` .TableOfContents)) 3 }}<details class="toc"><summary>In this post</summary>{{ .TableOfContents }}</details>{{ end }}
+    {{ $content | safeHTML }}
+    {{ with .GetTerms "categories" }}<p class="filed">Filed under {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p>{{ end }}
+  </div>
+</article>
+<nav class="wrap next" aria-label="More posts">
+  {{ with .NextInSection }}<a href="{{ .RelPermalink }}"><span>Newer</span>{{ .Title }}</a>{{ end }}
+  {{ with .PrevInSection }}<a href="{{ .RelPermalink }}"><span>Older</span>{{ .Title }}</a>{{ end }}
+</nav>
+{{ end }}

@@ -1,0 +1,67 @@
+baseURL = "https://zakforster.com/"
+locale = "en-GB"
+title = "Zak Forster"
+timeZone = "Europe/London"
+enableRobotsTXT = true
+enableEmoji = true
+summaryLength = 40
+
+[params]
+  description = "Personal website of Zak Forster: writing on software, books, the outdoors and whatever else is on my mind."
+  # Shown in the masthead on the home page
+  headline = "Software Engineer / Aspiring Adventure Seeker"
+  # Shown in the footer of every page
+  bio = "A professional Software Engineer with experience at leading financial institutions in London. Outside of work I’ve been making an effort to get outdoors, chasing small adventures and documenting the process here."
+  email = "zak@zakforster.com"
+  portrait = "img/23785D8E-D7E8-4319-950A-9DAA89F4DD95.JPG"
+
+[services.googleAnalytics]
+  id = "G-CRTVKKQF2P"
+
+[taxonomies]
+  category = "categories"
+
+[menus]
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/posts"
+    weight = 10
+  [[menus.main]]
+    name = "Books"
+    pageRef = "/books"
+    weight = 20
+
+  # My other sites, listed in the footer
+  [[menus.elsewhere]]
+    name = "Short Haul Hikes"
+    url = "https://shorthaulhikes.com/"
+    weight = 10
+    [menus.elsewhere.params]
+      about = "Small trips. Proper adventures."
+  [[menus.elsewhere]]
+    name = "Zakonomics"
+    url = "https://zakonomics.com/"
+    weight = 20
+    [menus.elsewhere.params]
+      about = "Investing, economics and UK politics."
+
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.highlight]
+  noClasses = false
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML"]
+  term = ["HTML", "RSS"]
+
+# Category pages stay out of the sitemap, as before
+[[cascade]]
+  [cascade.sitemap]
+    disable = true
+  [cascade.target]
+    kind = "{taxonomy,term}"

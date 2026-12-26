@@ -1,0 +1,10 @@
+<article class="row">
+  <div>
+    {{ partial "label.html" . }}
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{ with .Description }}<p>{{ . }}</p>{{ end }}
+    {{ partial "meta.html" . }}
+  </div>
+  {{ if .Params.book }}<a class="thumb book" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "cover.html" . }}</a>
+  {{ else }}{{ with .Resources.GetMatch "featured*" }}<a class="thumb" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "img.html" (dict "img" . "alt" "" "ratio" 1.5 "sizes" "220px") }}</a>{{ end }}{{ end }}
+</article>
