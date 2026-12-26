@@ -53,10 +53,10 @@ h2 a:hover, h3 a:hover { text-decoration: underline; }
 .bar nav a { text-decoration: none; padding-block: .75rem; }
 .bar nav a:hover, .bar nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .4em; }
 .theme { display: grid; place-items: center; width: 44px; height: 44px; margin-right: -12px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
-.plate { display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem; padding-block: clamp(1.75rem, 3.5vw, 2.75rem) clamp(1.25rem, 2.4vw, 1.75rem); border-bottom: 4px solid var(--ink); }
-.plate h1 { font-size: clamp(3.75rem, 12.5vw, 10.5rem); line-height: .8; font-weight: 600; letter-spacing: -.045em; margin-left: -.02em; white-space: nowrap; }
+.plate { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding-block: clamp(1rem, 2vw, 1.5rem); border-bottom: 4px solid var(--ink); }
+.plate h1 { font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1; font-weight: 600; letter-spacing: -.035em; margin-left: -.02em; white-space: nowrap; }
 .who { display: flex; align-items: center; gap: 1rem; max-width: 19rem; font-size: 1.1875rem; line-height: 1.25; font-style: italic; }
-.who img { width: 6rem; height: 6rem; object-fit: cover; flex: none; }
+.who img { width: 4.5rem; height: 4.5rem; object-fit: cover; flex: none; }
 
 /* Front page */
 .lead { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: var(--gap); padding-block: var(--gap); }
@@ -181,9 +181,6 @@ a:has(> .cover) { text-decoration: none; }
   .lead, .three, .two, .cols, .year { grid-template-columns: minmax(0, 1fr); }
   .lead > a { margin-inline: calc(clamp(1.125rem, 4vw, 2.5rem) * -1); }
   .three article + article::before { inset: calc(var(--gap) * -1) 0 auto; border-left: 0; border-top: 1px solid var(--rule); }
-  .plate { flex-direction: column; align-items: flex-start; }
-  .plate h1 { font-size: 17.5vw; }
-  .who img { width: 4rem; height: 4rem; }
   .year { gap: 0; }
   .feature { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .feature .cover { max-width: 15rem; }
@@ -191,6 +188,9 @@ a:has(> .cover) { text-decoration: none; }
   .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 560px) {
+  .plate { flex-direction: column; align-items: flex-start; gap: .75rem; }
+  .who { font-size: 1.0625rem; }
+  .who img { width: 3rem; height: 3rem; }
   .thumb { width: 6.5rem; }
   .thumb.book { padding: .75rem; }
   .thumb.book .cover { width: 100%; }
