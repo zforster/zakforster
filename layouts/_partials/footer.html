@@ -6,7 +6,7 @@
       <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
     </div>
     <div>
-      <h2>My other projects</h2>
+      <h2>Also by me</h2>
       <ul>{{ range site.Menus.elsewhere }}
         <li><a href="{{ .URL }}">{{ .Name }}</a> <span>{{ .Params.about }}</span></li>{{ end }}
       </ul>
