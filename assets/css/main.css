@@ -62,7 +62,8 @@ h2 a:hover, h3 a:hover { text-decoration: underline; }
 
 /* Front page */
 .lead { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: var(--gap); padding-block: var(--gap); }
-.lead h2 { font-size: clamp(2.125rem, 1.2rem + 2.7vw, 3.375rem); line-height: 1.02; letter-spacing: -.022em; margin-bottom: 1rem; }
+.lead > a img { width: 100%; height: 100%; object-fit: cover; } /* grows if a long headline runs past the photo */
+.lead h2 { font-size: clamp(1.875rem, 5.45vw - 1rem, 3.375rem); line-height: 1.02; letter-spacing: -.022em; margin-bottom: 1rem; }
 .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(var(--gap) * 2); padding-block: var(--gap) calc(var(--gap) * 1.6); border-top: 1px solid var(--rule); }
 .three article + article { position: relative; }
 .three article + article::before { content: ""; position: absolute; inset: 0 auto 0 calc(var(--gap) * -1); border-left: 1px solid var(--rule); }
@@ -182,6 +183,7 @@ a:has(> .cover) { text-decoration: none; }
 
 @media (max-width: 800px) {
   .lead, .three, .two, .cols, .year { grid-template-columns: minmax(0, 1fr); }
+  .lead h2 { font-size: clamp(2.125rem, 1.2rem + 2.7vw, 3.375rem); }
   .lead > a { margin-inline: calc(clamp(1.125rem, 4vw, 2.5rem) * -1); }
   .three article + article::before { inset: calc(var(--gap) * -1) 0 auto; border-left: 0; border-top: 1px solid var(--rule); }
   .year { gap: 0; }
