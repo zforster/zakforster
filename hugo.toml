@@ -37,7 +37,7 @@ summaryLength = 40
     url = "https://shorthaulhikes.com/"
     weight = 10
     [menus.elsewhere.params]
-      about = "Inspired by my recent efforts to seek adventure in the outdoors despite having limited free time, I created Short Haul Hikes to share curated hiking guides that show you can fit adventure into your life even if you’re time constrained."
+      about = "Inspired by my efforts to seek adventure despite limited free time, Short Haul Hikes is where I post curated hiking guides that show not all outdoor adventures require a sabbatical from work."
   # Hidden for now. Uncomment to bring it back.
   # [[menus.elsewhere]]
   #   name = "Zakonomics"
