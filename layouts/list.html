@@ -3,8 +3,8 @@
   {{ $here := . }}
   <nav class="browse" aria-label="Categories">
     <a href="{{ (site.GetPage "/posts").RelPermalink }}"{{ if eq .Kind "section" }} aria-current="page"{{ end }}>All</a>
-    {{ range site.Taxonomies.categories.Alphabetical }}{{ if ne .Page.LinkTitle "Books" }}<a href="{{ .Page.RelPermalink }}"{{ if eq .Page $here }} aria-current="page"{{ end }}>{{ .Page.LinkTitle }}</a>{{ end }}
-    {{ end }}<a href="{{ (site.GetPage "/books").RelPermalink }}">Books</a>
+    {{ range site.Taxonomies.categories.Alphabetical }}{{ if ne .Name "books" }}<a href="{{ .Page.RelPermalink }}"{{ if eq .Page $here }} aria-current="page"{{ end }}>{{ .Page.LinkTitle }}</a>{{ end }}
+    {{ end }}<a href="{{ (site.GetPage "/books").RelPermalink }}">{{ (site.GetPage "/books").LinkTitle }}</a>
   </nav>
 </div>
 <div class="wrap">

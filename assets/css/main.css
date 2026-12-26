@@ -204,3 +204,11 @@ a:has(> .cover) { text-decoration: none; }
   .row { gap: 1rem; }
   .next { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Smallest phones: keep the bar on one line */
+.bar a { white-space: nowrap; }
+@media (max-width: 23.5rem) {
+  .bar { gap: .75rem; }
+  .bar nav { gap: .75rem; font-size: .875rem; }
+  .bar > a { font-size: 1.125rem; }
+}

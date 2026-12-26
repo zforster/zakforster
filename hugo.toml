@@ -27,7 +27,7 @@ summaryLength = 40
     pageRef = "/posts"
     weight = 10
   [[menus.main]]
-    name = "Books"
+    name = "Reading list"
     pageRef = "/books"
     weight = 20
 

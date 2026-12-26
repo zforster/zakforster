@@ -5,7 +5,7 @@ title = '{{ replace .File.ContentBaseName "-" " " | title }}'
 description = ''
 categories = ['Books']
 
-# Having a [book] section is what puts a post on the Books page.
+# Having a [book] section is what puts a post on the Reading list.
 # Save the cover next to this file as cover.jpg (or .png).
 [book]
   title = '{{ replace .File.ContentBaseName "-" " " | title }}'

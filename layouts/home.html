@@ -29,7 +29,7 @@
 {{ with $books }}
 <section class="books">
   <div class="wrap">
-    <div class="head"><h2>Books</h2><a href="{{ (site.GetPage "/books").RelPermalink }}">All book notes</a></div>
+    <div class="head"><h2>{{ (site.GetPage "/books").LinkTitle }}</h2><a href="{{ (site.GetPage "/books").RelPermalink }}">All book notes</a></div>
     {{ range first 1 . }}{{ partial "book-feature.html" . }}{{ end }}
     {{ with first 4 (after 1 .) }}<div class="shelf">{{ range . }}{{ partial "book-card.html" . }}{{ end }}</div>{{ end }}
   </div>

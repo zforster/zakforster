@@ -16,7 +16,7 @@ Put `featured.jpg` (or `.png`) beside `index.md` for the main picture. The newes
 
     hugo new --kind book posts/deep-work
 
-Save the cover beside it as `cover.jpg` and fill in the `[book]` section at the top. That section is what puts the post on the Books page. The newest book gets the large slot, with its `line` as the pull quote. Without a cover image you get a plain typeset one.
+Save the cover beside it as `cover.jpg` and fill in the `[book]` section at the top. That section is what puts the post on the Reading list. The newest book gets the large slot, with its `line` as the pull quote. Without a cover image you get a plain typeset one.
 
 ## Where things are
 
