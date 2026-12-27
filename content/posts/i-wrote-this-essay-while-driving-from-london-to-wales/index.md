@@ -20,4 +20,4 @@ It also just makes the car journey more pleasant, because you're no longer think
 
 So next time you're on a long car journey on your own, why don't you open up Claude and start rambling your ideas to it?
 
-*Unashamedly written with the assistance of Claude in the car.*
+*Unashamedly written and posted with the assistance of Claude from the car.*
