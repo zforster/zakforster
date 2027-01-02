@@ -1,5 +1,5 @@
 +++
-date = "2027-01-02T09:00:00"
+date = "2027-01-02T00:00:00"
 draft = true
 title = "Why Quality Factor Investing Matters More Than Ever"
 categories = ['Investing']
