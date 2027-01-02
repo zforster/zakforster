@@ -9,7 +9,7 @@ summaryLength = 40
 [params]
   description = "Zak Forster’s personal site: things I’m trying, reading and learning, from technology and books to everyday life."
   # Shown in the footer of every page
-  bio = "I’m a software engineer with experience at leading financial institutions in London. Outside of work, I use this site as a space where I explore and write about my various and often uncorrelated interests."
+  bio = "I’m a software engineer working in finance in London. Outside of work, I use this site as a space where I explore and write about the things that pique my interest, from hiking and books to technology, investing and politics."
   email = "zak@zakforster.com"
   portrait = "img/23785D8E-D7E8-4319-950A-9DAA89F4DD95.JPG"
 
